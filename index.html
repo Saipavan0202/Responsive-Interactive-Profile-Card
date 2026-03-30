@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Profile Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <h1>Profile Card</h1>
+
+    <!-- Input Controls -->
+    <div class="controls">
+      <input type="text" id="nameInput" placeholder="Enter new name" />
+      <input type="text" id="titleInput" placeholder="Enter new title" />
+      <button id="updateBtn">Update Profile</button>
+    </div>
+
+    <!-- Profile Card -->
+    <div class="profile-card">
+      <!-- Image Section -->
+      <div class="image-section">
+        <img
+          src="https://via.placeholder.com/150"
+          alt="Profile Picture"
+          class="profile-image"
+        />
+      </div>
+
+      <!-- Basic Info Section -->
+      <div class="info-section">
+        <h2 id="profileName">Pavan</h2>
+        <h4 id="profileTitle">Front End Developer</h4>
+        <p class="bio">
+          Hello! I am a creative web developer who enjoys building clean,
+          responsive, and user-friendly websites.
+        </p>
+
+        <p id="hobbyDisplay"><strong>Hobby:</strong> Not selected yet</p>
+        <p id="viewCount"><strong>Profile Views:</strong> 0</p>
+
+        <div class="button-group">
+          <button id="hobbyBtn">Show Random Hobby</button>
+          <button id="viewBtn">Increase Views</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

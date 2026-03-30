@@ -1,0 +1,146 @@
+﻿/* Step 1: Basic page styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.page-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Step 2: Input section styling */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.controls input,
+.controls button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+/* Step 3: Profile card container */
+.profile-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+  /* Progressive layout: default vertical stack */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Step 4: Image section */
+.image-section {
+  text-align: center;
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  /* Optional float version */
+  float: left;
+  margin-right: 20px;
+  margin-bottom: 10px;
+}
+
+/* Step 5: Info section */
+.info-section h2 {
+  margin: 0 0 8px;
+}
+
+.info-section h4 {
+  margin: 0 0 12px;
+  color: #666;
+}
+
+.bio {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.button-group {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.button-group button {
+  padding: 10px 14px;
+  border: none;
+  background-color: #0077cc;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.button-group button:hover,
+.controls button:hover {
+  background-color: #005fa3;
+  color: white;
+}
+
+/* Step 6: Clear float after image */
+.info-section::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* Step 7: Responsive design for larger screens */
+@media (min-width: 768px) {
+  .profile-card {
+    /* Responsive enhancement for larger screens */
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    align-items: center;
+  }
+
+  .image-section {
+    text-align: center;
+  }
+
+  .profile-image {
+    float: none; /* remove float for grid layout */
+    margin: 0 auto;
+    display: block;
+  }
+}
+
+/* Step 8: Responsive design for smaller screens */
+@media (max-width: 767px) {
+  .profile-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .profile-image {
+    float: none;
+    margin: 0 auto 15px;
+    display: block;
+  }
+
+  .info-section {
+    text-align: center;
+  }
+
+  .button-group {
+    justify-content: center;
+  }
+}
